@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Save data
+kana_save.json
+
+# Textual Dev
+*.log
+textual.log
+
+# Virtual Environments
+venv/
+.env/
+env/
+ENV/
